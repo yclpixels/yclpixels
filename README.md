@@ -21,11 +21,6 @@
 
 `JavaScript` `Cloudflare Workers` `PWA`
 
-### [Tümtürkler](https://tumturktarimhayvancilik.com)
-Polatlı'daki bir tarım ve hayvancılık firmasının kurumsal web sitesi.
-
-`HTML` `Cloudflare Workers`
-
 ## İletişim
 
 [yclgames.com](https://yclgames.com) · support@yclgames.com
